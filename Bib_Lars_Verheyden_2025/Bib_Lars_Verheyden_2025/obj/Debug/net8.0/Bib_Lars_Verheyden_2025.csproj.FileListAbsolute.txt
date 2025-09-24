@@ -1,0 +1,15 @@
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\bin\Debug\net8.0\Bib_Lars_Verheyden_2025.exe
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\bin\Debug\net8.0\Bib_Lars_Verheyden_2025.deps.json
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\bin\Debug\net8.0\Bib_Lars_Verheyden_2025.runtimeconfig.json
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\bin\Debug\net8.0\Bib_Lars_Verheyden_2025.dll
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\bin\Debug\net8.0\Bib_Lars_Verheyden_2025.pdb
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\Bib_Lars_Verheyden_2025.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\Bib_Lars_Verheyden_2025.AssemblyInfoInputs.cache
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\Bib_Lars_Verheyden_2025.AssemblyInfo.cs
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\Bib_Lars_Verheyden_2025.csproj.CoreCompileInputs.cache
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\Bib_Lars_Verheyden_2025.sourcelink.json
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\Bib_Lars_Verheyden_2025.dll
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\refint\Bib_Lars_Verheyden_2025.dll
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\Bib_Lars_Verheyden_2025.pdb
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\Bib_Lars_Verheyden_2025.genruntimeconfig.cache
+C:\Users\s136636\Desktop\OO Programmeren\Bib_Lars_Verheyden_2025\Bib_Lars_Verheyden_2025\obj\Debug\net8.0\ref\Bib_Lars_Verheyden_2025.dll
